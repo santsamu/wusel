@@ -1,0 +1,42 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:background="#FAF7EF">
+
+    <FrameLayout android:id="@+id/viewer"
+        android:layout_width="match_parent" android:layout_height="match_parent" />
+
+    <ScrollView android:id="@+id/setup"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:fillViewport="true" android:background="#FAF7EF">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center" android:orientation="vertical" android:padding="24dp">
+            <LinearLayout android:layout_width="@dimen/form_width" android:layout_height="wrap_content"
+                android:orientation="vertical" android:focusableInTouchMode="true">
+                <ImageView android:layout_width="88dp" android:layout_height="72dp"
+                    android:importantForAccessibility="no" android:src="@drawable/hedgehog"
+                    android:scaleType="fitStart" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp" android:text="@string/connect_title"
+                    android:textSize="30sp" android:textStyle="bold" android:textColor="#153F3B" />
+                <TextView android:id="@+id/help" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:layout_marginTop="8dp"
+                    android:text="@string/address_help" android:textSize="16sp" android:textColor="#435954"
+                    android:accessibilityLiveRegion="polite" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_marginTop="24dp" android:labelFor="@+id/address"
+                    android:text="@string/address_label" android:textStyle="bold" android:textColor="#153F3B" />
+                <EditText android:id="@id/address" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:minHeight="48dp" android:singleLine="true"
+                    android:inputType="textUri" android:imeOptions="actionGo" android:textSize="16sp"
+                    android:selectAllOnFocus="true" />
+                <Button android:id="@+id/connect" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:minHeight="52dp"
+                    android:layout_marginTop="16dp" android:text="@string/connect"
+                    android:textAllCaps="false" android:backgroundTint="#176351" android:textColor="#FFFFFF" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

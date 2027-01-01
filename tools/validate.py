@@ -96,6 +96,9 @@ def validate_archive(path, version):
             require(entry.suffix.lower() not in {'.sqlite3','.db','.pyc'},'Database or bytecode in archive')
         required=('wusel/agent.md','wusel/AGENTS.md','wusel/wusel/config.yaml','wusel/wusel/Dockerfile','wusel/wusel/icon.png','wusel/wusel/logo.png','wusel/wusel/static/wusel-logo.png','wusel/wusel/static/wusel-mark.png','wusel/wusel/static/favicon.ico','wusel/wusel/static/favicon-16.png','wusel/wusel/static/favicon-32.png','wusel/wusel/static/favicon-192.png','wusel/wusel/static/favicon-512.png','wusel/wusel/static/apple-touch-icon.png','wusel/wusel/static/icons.js','wusel/wusel/static/app.js','wusel/wusel/static/i18n.js','wusel/wusel/static/index.html','wusel/wusel/static/manifest.webmanifest','wusel/wusel/static/style.css','wusel/wusel/static/themes.css','wusel/wusel/weather.py','wusel/wusel/server.py','wusel/wusel/requirements.txt','wusel/tools/validate.py','wusel/requirements-dev.txt')
         require(all(name in names for name in required),'Required source file missing from archive')
+        require('wusel/android/src/main/AndroidManifest.xml' in names and
+                'wusel/android/gradle/wrapper/gradle-wrapper.jar' in names,
+                'Android viewer project missing from archive')
         require('wusel/wusel/apparmor.txt' in names,'AppArmor profile missing from archive')
         require(archive.read('wusel/wusel/apparmor.txt')==(ROOT/'wusel/apparmor.txt').read_bytes(),
                 'Packaged AppArmor profile differs from source')

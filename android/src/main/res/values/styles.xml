@@ -1,0 +1,8 @@
+<resources>
+    <style name="WuselTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">#176351</item>
+        <item name="android:windowBackground">#FAF7EF</item>
+        <item name="android:statusBarColor">#174C47</item>
+        <item name="android:navigationBarColor">#174C47</item>
+    </style>
+</resources>

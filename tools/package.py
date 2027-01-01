@@ -9,6 +9,13 @@ APP = PROJECT / 'wusel'
 SKIP = {'__pycache__', '.venv', 'node_modules', '.git', 'work'}
 
 def files():
+    android = PROJECT / 'android'
+    for name in ('settings.gradle', 'build.gradle', 'gradle.properties', 'gradlew', 'gradlew.bat',
+                 'gradle/wrapper/gradle-wrapper.jar', 'gradle/wrapper/gradle-wrapper.properties'):
+        yield android / name
+    for path in (android / 'src').rglob('*'):
+        if path.is_file() and path.suffix in {'.java', '.xml', '.png'}:
+            yield path
     for name in ('wusel', 'tests', 'tools', '.github'):
         for path in (PROJECT / name).rglob('*'):
             if path.is_file() and not any(part in SKIP for part in path.relative_to(PROJECT).parts) and path.suffix not in {'.pyc','.sqlite3','.db'}:

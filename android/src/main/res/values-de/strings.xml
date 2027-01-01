@@ -1,0 +1,9 @@
+<resources>
+    <string name="connect_title">Mit Wusel verbinden</string>
+    <string name="address_help">Gib die Adresse ein, mit der du Wusel zu Hause öffnest. Mit der Zurück-Funktion von Android kommst du wieder hierher.</string>
+    <string name="address_label">Wusel-Serveradresse</string>
+    <string name="connect">Wusel öffnen</string>
+    <string name="invalid_address">Gib eine Serveradresse mit http:// oder https:// ein, zum Beispiel http://homeassistant.local:8099/.</string>
+    <string name="connection_error">Wusel ist nicht erreichbar. Prüfe die WLAN-Verbindung und die Serveradresse und versuche es erneut.</string>
+    <string name="tls_error">Das Serverzertifikat konnte nicht bestätigt werden. Prüfe die HTTPS-Adresse und das Zertifikat.</string>
+</resources>
