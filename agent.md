@@ -90,6 +90,10 @@ The selected hedgehog is Wusel's fixed brand artwork. `wusel/static/wusel-logo.p
 
 `static/manifest.webmanifest` is public and explicitly allowlisted as `application/manifest+json`. It uses relative URLs resolving to the app root and existing 192/512 icons, and requests fullscreen with browser-defined fallback. The entry HTML includes Apple standalone/title/status-bar metadata. Keep local HTTP usable; Home Screen installation and fullscreen depend on browser/OS, with trusted HTTPS normally needed for standard PWA promotion. No service worker, offline cache, device locking or wake lock is implemented. Installed sessions retain the normal 12-hour expiry. Keep bilingual tablet setup guidance accurate.
 
+## Android viewer
+
+The standalone Android viewer lives in `android/` and uses the system WebView with JavaScript, DOM storage and first-party cookies. The user configures the Wusel server on first launch. Android Back opens connection settings at the root. Retain local HTTP support, HTTPS certificate checks, same-origin navigation and the existing server login. Switching addresses clears WebView cookies before the next server loads. Android has its own version and build, independent of the Home Assistant container. Use JDK 17 and Android SDK 35, then run `sh gradlew testDebugUnitTest lintDebug assembleDebug` from `android/` (Windows: `.\gradlew.bat`). CI uploads the debug APK.
+
 ## Identity, storage and authentication
 
 - Home Assistant slug: `wusel`; local installation ID: `local_wusel`.

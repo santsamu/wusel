@@ -44,6 +44,12 @@ Eine ruhige Routinen-App für Kinder und Eltern. Wusel läuft lokal auf Home Ass
 
 [English instructions](README.md)
 
+## Native Android-App
+
+Auf Handys und Tablets ab Android 7.0 kannst du Wusel als eigene App öffnen. Installiere `Wusel-debug.apk` auf dem Android-Gerät. Verbinde dich mit dem Heimnetz, öffne die App und bestätige `http://homeassistant.local:8099/` oder gib die Adresse deines Pi ein. Tippe auf **Wusel öffnen** und melde dich mit deinem Wusel-Konto an. Die App merkt sich die Adresse. Mit der Zurück-Taste oder Zurück-Geste von Android kannst du sie später ändern.
+
+Die APK lässt sich im Projektordner `android/` mit Android Studio bauen. Für die Kommandozeile brauchst du JDK 17 und Android SDK 35. Starte dort `./gradlew.bat assembleDebug` unter Windows oder `sh gradlew assembleDebug` unter Linux/macOS. Die APK liegt anschließend unter `android/build/outputs/apk/debug/`.
+
 ## Tablet-Startbildschirm und Vollbild
 
 Wusel auf dem Tablet direkt unter `http://homeassistant.local:8099/` (oder der IP-Adresse des Pi) öffnen. Auf dem iPad in Safari → Teilen → Zum Home-Bildschirm wählen, **Als Web-App öffnen** aktivieren, falls angeboten, und das neue Wusel-Symbol starten. Auf Android im Browsermenü → **Zum Startbildschirm hinzufügen** / **App installieren** wählen und dieses Symbol starten. Menünamen und Unterstützung hängen von Browser und Betriebssystem ab. In der installierten Ansicht kann eine erneute Anmeldung nötig sein; Sitzungen laufen weiterhin nach 12 Stunden ab.

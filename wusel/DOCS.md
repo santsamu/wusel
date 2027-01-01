@@ -38,6 +38,12 @@ A calm routine app for children and parents, hosted locally on Home Assistant OS
 
 [Deutsche Anleitung](DOCS.de.md)
 
+## Native Android app
+
+On phones and tablets running Android 7.0 or later, install `Wusel-debug.apk` and connect to your home network. Open the app, confirm `http://homeassistant.local:8099/` or enter your Pi’s address, then tap **Open Wusel** and sign in with your Wusel account. The app remembers the address. Use Android’s Back button or gesture to change it later.
+
+To build the APK, open the `android/` project in Android Studio. For a command-line build, use JDK 17 and Android SDK 35. From `android/`, run `./gradlew.bat assembleDebug` on Windows or `sh gradlew assembleDebug` on Linux/macOS. The APK appears in `android/build/outputs/apk/debug/`.
+
 ## Tablet Home Screen and fullscreen
 
 Open Wusel directly at `http://homeassistant.local:8099/` (or the Pi's IP address) on the tablet. On iPad, use Safari → Share → Add to Home Screen, enable **Open as Web App** if offered, and launch the new Wusel icon. On Android, use the browser menu → **Add to Home screen** / **Install app**, then launch that icon. Menu names and support vary by browser and OS version. You may need to sign in again in the installed view; sessions still expire after 12 hours.

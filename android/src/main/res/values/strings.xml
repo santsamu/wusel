@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name" translatable="false">Wusel</string>
+    <string name="connect_title">Connect to Wusel</string>
+    <string name="address_help">Enter the address you use to open Wusel at home. Use Android’s Back gesture to return here.</string>
+    <string name="address_label">Wusel server address</string>
+    <string name="connect">Open Wusel</string>
+    <string name="invalid_address">Enter an http:// or https:// server address, for example http://homeassistant.local:8099/.</string>
+    <string name="connection_error">Couldn’t open Wusel. Check your Wi-Fi connection and the server address, then try again.</string>
+    <string name="tls_error">The server certificate could not be verified. Check the HTTPS address and certificate.</string>
+</resources>

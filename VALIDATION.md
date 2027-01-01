@@ -1,5 +1,12 @@
 # Validation history
 
+## Android viewer 1.0.0
+
+- Built the debug APK with the Gradle wrapper and JDK 17. Android build-tools verified the APK v2 signature, launcher activity, minimum API 24 and target API 35.
+- Four JVM tests passed, including a Robolectric activity test on API 34 for first launch, invalid input, opening the WebView, Android Back and reopening a saved address. The address tests covered IPv4, IPv6, HTTPS, base paths and origin matching.
+- Android lint completed with zero errors. All seven CI/packaging regression tests passed, including a real local HTTP smoke test of the Wusel server. The source archive includes the Android project and wrapper.
+- The Windows Android emulator exited during startup with hardware acceleration unavailable. WebView rendering, sign-in and touch input on a device still need a device test.
+
 ## 1.0.1 validation
 
 - Added a least-privilege AppArmor profile and an explicit enabled manifest setting. The profile grants read-only application/runtime access, private /data writes and locks, Docker init/Python execution, and TCP/DNS sockets. It excludes shell execution, application-code writes, unrelated data directories and raw networking. Host networking and the existing Core API proxy permission remain unchanged; socket rules do not restrict destination hosts.
